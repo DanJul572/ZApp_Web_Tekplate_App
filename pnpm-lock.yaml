@@ -87,8 +87,8 @@ importers:
         specifier: ^11.1.0
         version: 11.1.0
       zapp_web_app:
-        specifier: ^1.0.5
-        version: 1.0.5(@babel/runtime@7.28.3)(@mui/system@7.3.1(@emotion/react@11.14.0(@types/react@19.1.10)(react@19.1.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.10)(react@19.1.1))(@types/react@19.1.10)(react@19.1.1))(@types/react@19.1.10)(react@19.1.1))(@types/react@19.1.10)
+        specifier: ^1.0.6
+        version: 1.0.6(@babel/runtime@7.28.3)(@mui/system@7.3.1(@emotion/react@11.14.0(@types/react@19.1.10)(react@19.1.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.10)(react@19.1.1))(@types/react@19.1.10)(react@19.1.1))(@types/react@19.1.10)(react@19.1.1))(@types/react@19.1.10)
     devDependencies:
       '@biomejs/biome':
         specifier: ^2.2.0
@@ -1617,8 +1617,8 @@ packages:
     resolution: {integrity: sha512-r3vXyErRCYJ7wg28yvBY5VSoAF8ZvlcW9/BwUzEtUsjvX/DKs24dIkuwjtuprwJJHsbyUbLApepYTR1BN4uHrg==}
     engines: {node: '>= 6'}
 
-  zapp_web_app@1.0.5:
-    resolution: {integrity: sha512-4f26TKEc7JcpTqoa7c5MrNFl951xmNeXRZFFsl2lIO9Nlw5OJ2igjaOpsU87JD157sQeAvJxMaxMVOdElLjZ9A==}
+  zapp_web_app@1.0.6:
+    resolution: {integrity: sha512-lM0zaKXx1vs/ATtzBGiUzzTOqJk1FgNYoXHu3C8puoFF2/TfzJE5vzcKzCb+1LMUdyajfjrlN0jOfWmpNmsuaA==}
 
   zwitch@2.0.4:
     resolution: {integrity: sha512-bXE4cR/kVZhKZX/RjPEflHaKVhUVl85noU3v6b8apfQEc1x4A+zBxjZ4lN8LqGd6WZ3dl98pY4o717VFmoPp+A==}
@@ -3233,7 +3233,7 @@ snapshots:
 
   yaml@1.10.2: {}
 
-  zapp_web_app@1.0.5(@babel/runtime@7.28.3)(@mui/system@7.3.1(@emotion/react@11.14.0(@types/react@19.1.10)(react@19.1.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.10)(react@19.1.1))(@types/react@19.1.10)(react@19.1.1))(@types/react@19.1.10)(react@19.1.1))(@types/react@19.1.10):
+  zapp_web_app@1.0.6(@babel/runtime@7.28.3)(@mui/system@7.3.1(@emotion/react@11.14.0(@types/react@19.1.10)(react@19.1.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.10)(react@19.1.1))(@types/react@19.1.10)(react@19.1.1))(@types/react@19.1.10)(react@19.1.1))(@types/react@19.1.10):
     dependencies:
       '@emotion/react': 11.14.0(@types/react@19.1.10)(react@19.1.1)
       '@emotion/styled': 11.14.1(@emotion/react@11.14.0(@types/react@19.1.10)(react@19.1.1))(@types/react@19.1.10)(react@19.1.1)

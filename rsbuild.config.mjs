@@ -15,6 +15,7 @@ export default defineConfig({
   resolve: {
     alias: {
       '@zapp': './node_modules/zapp_web_app/dist',
+      '@configs': './src/configs',
     },
   },
 });
