@@ -8,7 +8,7 @@ import '@fontsource/roboto/500.css';
 import '@fontsource/roboto/700.css';
 
 import Layout from '@zapp/pages/layout';
-import routes from '@zapp/routes';
+import routes from './routes';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
